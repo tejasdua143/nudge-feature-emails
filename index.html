@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nudge Emails, Superhuman style (6)</title>
+<style>
+  :root{
+    --blue:#0A1925;--ink:#0d1924;--cta:#0A1925;--primary:#0A1925;
+    --bg:#eef1f5;--line:#e2e7ee;--muted:#6b7785;--body:#33404e;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    background:var(--bg);color:var(--ink);-webkit-font-smoothing:antialiased;
+    padding:44px 18px 70px;
+  }
+  .head{max-width:680px;margin:0 auto 34px;text-align:center}
+  .head h1{font-size:24px;font-weight:700;letter-spacing:-.02em}
+  .head p{margin-top:7px;color:var(--muted);font-size:13px}
+  .head .legend{margin-top:14px;font-size:12px;color:var(--muted)}
+  .head code{background:#fff;border:1px solid var(--line);padding:2px 6px;border-radius:4px}
+
+  .block{max-width:680px;margin:0 auto}
+  .fhead{display:flex;align-items:center;gap:9px;margin:42px 0 14px;
+    padding-bottom:9px;border-bottom:2px solid var(--ink)}
+  .fhead h2{font-size:16px;font-weight:700;letter-spacing:-.01em}
+  .tag{font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;
+    padding:3px 8px;border-radius:999px}
+  .tag.pro{background:var(--blue);color:#fff}
+  .tag.service{background:#C2410C;color:#fff}
+  .fhead .count{margin-left:auto;font-size:12px;color:var(--muted)}
+
+  .subject-bar{background:#fff;border:1px solid var(--line);border-bottom:none;
+    border-radius:10px 10px 0 0;padding:11px 18px;font-size:13px}
+  .subject-bar .from{color:var(--muted);font-size:12px}
+  .subject-bar .subj{font-weight:600;margin-top:3px;color:var(--ink)}
+  .subject-bar .pre{color:var(--muted);margin-top:2px;font-size:12px}
+
+  .email{background:#fff;border:1px solid var(--line);border-radius:0 0 10px 10px}
+  .ei{max-width:600px;margin:0 auto;padding:34px 44px 30px;
+    font-size:15px;line-height:1.62;color:var(--body)}
+  .ei p{margin:0 0 14px}
+  .ei .greet{color:var(--ink)}
+
+  .hero{position:relative;border-radius:12px;overflow:hidden;
+    margin:6px 0 18px;height:178px;border:1px solid var(--line)}
+  .hero .win{position:absolute;inset:18px;background:#fff;border-radius:8px;
+    box-shadow:0 8px 22px rgba(13,25,36,.10);padding:14px 16px;overflow:hidden}
+  .hero .bar{display:flex;gap:5px;margin-bottom:12px}
+  .hero .bar i{width:8px;height:8px;border-radius:50%;background:#e2e7ee;display:block}
+  .hero .ln{height:7px;border-radius:4px;background:#eef1f5;margin:7px 0}
+  .hero .ln.s{width:42%}.hero .ln.m{width:68%}.hero .ln.l{width:88%}
+  .hero .accent{background:rgba(10,25,37,.14)}
+  .hero .play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);
+    width:46px;height:46px;border-radius:50%;background:#fff;
+    box-shadow:0 4px 14px rgba(13,25,36,.22);display:flex;align-items:center;justify-content:center}
+  .hero .play::after{content:"";border-style:solid;border-width:8px 0 8px 13px;
+    border-color:transparent transparent transparent var(--ink);margin-left:3px}
+  .hero .cap{position:absolute;left:16px;bottom:12px;font-size:11px;font-weight:600;
+    color:var(--ink);background:#fff;padding:3px 8px;border-radius:5px;
+    box-shadow:0 2px 6px rgba(13,25,36,.12)}
+
+  .vlist{list-style:none;margin:2px 0 16px;padding:0}
+  .vlist li{position:relative;padding:5px 0 5px 30px;font-size:14.5px;line-height:1.5;color:var(--body)}
+  .vlist li .e{position:absolute;left:0;top:4px;font-size:16px;line-height:1}
+  .vlist li b{color:var(--ink)}
+
+  .cta{display:inline-block;margin:4px 0 6px;background:var(--cta);color:#fff;
+    text-decoration:none;font-size:14px;font-weight:600;padding:13px 24px;
+    border-radius:8px}
+  .sign{margin-top:18px;color:var(--ink)}
+  .reintro{margin-top:18px;padding-top:14px;border-top:1px solid var(--line);
+    font-size:11px;color:#9aa4af}
+  .reintro a{color:#9aa4af}
+  .ew{margin-bottom:30px}
+  @media(max-width:640px){.ei{padding:26px 22px}.hero{height:150px}}
+</style>
+</head>
+<body>
+
+<!-- 1 · brand-kit -->
+<div class="block">
+  <div class="fhead"><h2>brand-kit — Brand Kit</h2></div>
+  <div class="ew">
+    <div class="subject-bar">
+      <div class="subj">Generate your workspace brand kit 🎨</div>
+    </div>
+    <div class="email"><div class="ei">
+      <p class="greet">Hi Alex,</p>
+      <p>Ensuring every presentation matches your company’s visual guidelines usually means constantly hunting for logo files and pasting hex codes. 🕵️‍♂️</p>
+      <div class="hero"><div class="win"><div class="bar"><i></i><i></i><i></i></div>
+        <div class="ln accent l"></div><div class="ln s"></div><div class="ln accent m"></div><div class="ln m"></div></div>
+        <div class="play"></div><div class="cap">Brand Kit · apply</div></div>
+      <p>Your workspace already includes a Centralized Brand Kit to automate this process. ⚙️</p>
+      <p>Just enter your company URL. We instantly fetch your fonts, exact colors, high-resolution logos, and image styles, automatically building a repository for your entire team to use on any deck. 🌐</p>
+      <p>To lock in your assets, navigate to Workspace Settings → Brand Kit. 🔒</p>
+      <a class="cta" href="#">Open Brand Kit</a>
+      <p class="sign">Speak soon,<br>Dhruv<br><span style="color:var(--muted);font-size:13px">Co-founder, Presentations.ai</span></p>
+      <p class="reintro">You’re receiving this because you have a Presentations.ai account · <a href="#">Unsubscribe</a></p>
+    </div></div>
+  </div>
+</div>
+
+<!-- 2 · unbranded -->
+<div class="block">
+  <div class="fhead"><h2>unbranded — Remove Watermark &amp; Share</h2></div>
+  <div class="ew">
+    <div class="subject-bar">
+      <div class="subj">Make every presentation look entirely yours 💼</div>
+    </div>
+    <div class="email"><div class="ei">
+      <p class="greet">Hi Alex,</p>
+      <p>When pitching to high-value clients, your firm’s brand should be the only one they see. 🏢</p>
+      <div class="hero"><div class="win"><div class="bar"><i></i><i></i><i></i></div>
+        <div class="ln l"></div><div class="ln m"></div><div class="ln accent s"></div><div class="ln m"></div></div>
+        <div class="play"></div><div class="cap">Clean export</div></div>
+      <p>You can instantly strip all default platform branding from your presentations before you hit send. ✨</p>
+      <p>Generate a clean link or export the file to send a fully white-labeled asset directly to your stakeholders, maintaining complete brand ownership and a professional image. 🤝</p>
+      <a class="cta" href="#">Remove watermark</a>
+      <p class="sign">Speak soon,<br>Dhruv<br><span style="color:var(--muted);font-size:13px">Co-founder, Presentations.ai</span></p>
+      <p class="reintro">You’re receiving this because you have a Presentations.ai account · <a href="#">Unsubscribe</a></p>
+    </div></div>
+  </div>
+</div>
+
+<!-- 3 · export -->
+<div class="block">
+  <div class="fhead"><h2>export — Export &amp; Share</h2></div>
+  <div class="ew">
+    <div class="subject-bar">
+      <div class="subj">Export directly to PPTX and PDF 📥</div>
+    </div>
+    <div class="email"><div class="ei">
+      <p class="greet">Hi Alex,</p>
+      <p>Presenting offline or sharing a hard copy with a client often means compromising on your deck’s interactive design or formatting. 📉</p>
+      <div class="hero"><div class="win"><div class="bar"><i></i><i></i><i></i></div>
+        <div class="ln m"></div><div class="ln accent l"></div><div class="ln s"></div><div class="ln m"></div></div>
+        <div class="play"></div><div class="cap">Export · .pptx</div></div>
+      <p>You don’t have to keep your work confined to the browser. 🔓</p>
+      <p>You can export your presentations directly to fully editable PowerPoint (PPTX) files or high-resolution PDFs. 📄 Every typography choice, layout grid, and vector graphic is preserved exactly as it appears in the web editor.</p>
+      <a class="cta" href="#">Export your deck</a>
+      <p class="sign">Speak soon,<br>Dhruv<br><span style="color:var(--muted);font-size:13px">Co-founder, Presentations.ai</span></p>
+      <p class="reintro">You’re receiving this because you have a Presentations.ai account · <a href="#">Unsubscribe</a></p>
+    </div></div>
+  </div>
+</div>
+
+<!-- 4 · invite-collab -->
+<div class="block">
+  <div class="fhead"><h2>invite-collab — Invite Collaborators</h2></div>
+  <div class="ew">
+    <div class="subject-bar">
+      <div class="subj">Edit presentations in real-time with your team 👥</div>
+    </div>
+    <div class="email"><div class="ei">
+      <p class="greet">Hi Alex,</p>
+      <p>Collaborating on a presentation traditionally requires emailing files back and forth, leading to missing feedback and version control nightmares. 🌪️</p>
+      <div class="hero"><div class="win"><div class="bar"><i></i><i></i><i></i></div>
+        <div class="ln l"></div><div class="ln accent m"></div><div class="ln accent s"></div><div class="ln m"></div></div>
+        <div class="play"></div><div class="cap">Comments · live</div></div>
+      <p>You can bypass this entirely by inviting guests and teammates. 🚀</p>
+      <p>Invite internal team members and external guests to edit and comment on decks in real time. 💬 Work on the same slide concurrently with live cursors, leave contextual comments, and tag stakeholders to unblock approvals immediately.</p>
+      <p>To add a collaborator right now, hit Share → Invite Users. 🔗</p>
+      <a class="cta" href="#">Invite collaborators</a>
+      <p class="sign">Speak soon,<br>Dhruv<br><span style="color:var(--muted);font-size:13px">Co-founder, Presentations.ai</span></p>
+      <p class="reintro">You’re receiving this because you have a Presentations.ai account · <a href="#">Unsubscribe</a></p>
+    </div></div>
+  </div>
+</div>
+
+<!-- 5 · analytics -->
+<div class="block">
+  <div class="fhead"><h2>analytics — Viewer Analytics</h2></div>
+  <div class="ew">
+    <div class="subject-bar">
+      <div class="subj">Track slide-by-slide client engagement 📊</div>
+    </div>
+    <div class="email"><div class="ei">
+      <p class="greet">Hi Alex,</p>
+      <p>After sending a pitch deck, you are usually left guessing if the client actually read the proposal or if they just skimmed the pricing slide. 🤔</p>
+      <div class="hero"><div class="win"><div class="bar"><i></i><i></i><i></i></div>
+        <div class="ln s"></div><div class="ln accent l"></div><div class="ln accent m"></div><div class="ln s"></div></div>
+        <div class="play"></div><div class="cap">Analytics · views</div></div>
+      <p>You have access to native Presentation Analytics on every shared deck to eliminate the guesswork. 🎯</p>
+      <p>Send your presentation via a workspace link, and we immediately track exact viewer engagement. 📈 You can monitor active user sessions, slide-drop rates, and time spent per slide.</p>
+      <p>To view your metrics, click the Analytics tab on any shared deck. 👁️</p>
+      <a class="cta" href="#">View analytics</a>
+      <p class="sign">Speak soon,<br>Dhruv<br><span style="color:var(--muted);font-size:13px">Co-founder, Presentations.ai</span></p>
+      <p class="reintro">You’re receiving this because you have a Presentations.ai account · <a href="#">Unsubscribe</a></p>
+    </div></div>
+  </div>
+</div>
+
+<!-- 6 · ai-models -->
+<div class="block">
+  <div class="fhead"><h2>ai-models — Better AI Models</h2></div>
+  <div class="ew">
+    <div class="subject-bar">
+      <div class="subj">Upgrade to Pro: Unlock our most advanced AI models ⚡️</div>
+    </div>
+    <div class="email"><div class="ei">
+      <p class="greet">Hi Alex,</p>
+      <p>Building a standard deck is fast. An executive-ready one takes hours of outlining, structuring, and refining. ⏳</p>
+      <div class="hero"><div class="win"><div class="bar"><i></i><i></i><i></i></div>
+        <div class="ln l"></div><div class="ln accent m"></div><div class="ln s"></div><div class="ln m"></div></div>
+        <div class="play"></div><div class="cap">Ask AI · 0:18</div></div>
+      <p>Our Pro plan skips that. You get our most advanced AI models, built for complex structural logic. 🚀</p>
+      <p>Paste your notes or a topic. The Pro engine turns them into a sound narrative structure with high-fidelity layouts, ready for high-stakes meetings. 🏗️</p>
+      <a class="cta" href="#">Upgrade to Pro</a>
+      <p class="sign">Speak soon,<br>Dhruv<br><span style="color:var(--muted);font-size:13px">Co-founder, Presentations.ai</span></p>
+      <p class="reintro">You’re receiving this because you have a Presentations.ai account · <a href="#">Unsubscribe</a></p>
+    </div></div>
+  </div>
+</div>
+
+</body>
+</html>
